@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EnerPaso - Energía Sostenible</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            color: #2D3748;
+            background-color: #F7FAFC;
+        }
+        .bg-custom-dark {
+            background-color: #1A202C;
+        }
+        .text-custom-light {
+            color: #E2E8F0;
+        }
+    </style>
+</head>
+<body class="bg-gray-100">
+
+    <!-- Header y Hero Section -->
+    <header class="bg-custom-dark text-custom-light py-12 px-6 lg:px-16 text-center shadow-lg">
+        <h1 class="text-4xl lg:text-5xl font-extrabold mb-4">Cada Paso Cuenta</h1>
+        <h2 class="text-xl lg:text-2xl font-semibold opacity-80">Energía Sostenible para Tu Ciudad</h2>
+        <p class="mt-4 max-w-2xl mx-auto text-sm lg:text-base opacity-70">
+            Transformando el movimiento diario en electricidad limpia y oportunidades para todos.
+        </p>
+    </header>
+
+    <main class="container mx-auto px-4 py-12">
+
+        <!-- Sección del Reto -->
+        <section class="my-12">
+            <div class="bg-white rounded-2xl p-8 shadow-xl">
+                <h3 class="text-3xl font-bold mb-4 text-center text-teal-600">El Reto</h3>
+                <p class="text-lg mb-6 text-center">Espacios Públicos Sin Luz: Un Problema Urgente</p>
+                <div class="grid md:grid-cols-2 gap-8 items-center">
+                    <div>
+                        <ul class="list-disc list-inside space-y-3">
+                            <li>Inseguridad ciudadana y percepción de peligro.</li>
+                            <li>Limitación en el uso de espacios públicos durante la noche.</li>
+                            <li>Ausencia de infraestructura básica para la conectividad y carga de dispositivos.</li>
+                            <li>Mayor dependencia de fuentes de energía no renovables.</li>
+                        </ul>
+                    </div>
+                    <div class="flex justify-center">
+                        <img src="https://placehold.co/400x300/4299E1/ffffff?text=Ciudad+Oscura" alt="Ilustración de una parada de autobús oscura" class="rounded-lg shadow-md">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de la Solución -->
+        <section class="my-12">
+            <div class="bg-custom-dark text-custom-light rounded-2xl p-8 shadow-xl">
+                <h3 class="text-3xl font-bold mb-4 text-center text-yellow-400">La Solución</h3>
+                <p class="text-lg mb-6 text-center opacity-80">
+                    EnerPaso: Baldosas Piezoeléctricas que Iluminan el Camino
+                </p>
+                <div class="grid md:grid-cols-3 gap-8 text-center">
+                    <div class="flex flex-col items-center">
+                        <div class="mb-4 text-4xl">💡</div>
+                        <h4 class="font-semibold text-lg">Iluminación Inteligente</h4>
+                        <p class="mt-2 text-sm opacity-70">Senderos y paraderos que se auto-iluminan con la energía generada por los transeúntes.</p>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <div class="mb-4 text-4xl">📱</div>
+                        <h4 class="font-semibold text-lg">Carga de Dispositivos</h4>
+                        <p class="mt-2 text-sm opacity-70">Puntos de carga USB gratuitos en áreas públicas para móviles y otros aparatos.</p>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <div class="mb-4 text-4xl">📊</div>
+                        <h4 class="font-semibold text-lg">Monitorización en Tiempo Real</h4>
+                        <p class="mt-2 text-sm opacity-70">Pantallas interactivas que muestran la energía generada, la reducción de CO2 y datos de uso.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de Cómo Funciona -->
+        <section class="my-12">
+            <div class="bg-white rounded-2xl p-8 shadow-xl">
+                <h3 class="text-3xl font-bold mb-4 text-center text-teal-600">Cómo Funciona</h3>
+                <p class="text-lg mb-6 text-center">La Tecnología Piezoeléctrica en Acción</p>
+                <div class="flex justify-center items-center flex-wrap gap-8">
+                    <div class="text-center">
+                        <div class="text-5xl mb-2">🦶</div>
+                        <p class="font-semibold">Presión</p>
+                    </div>
+                    <div class="text-4xl text-yellow-500">→</div>
+                    <div class="text-center">
+                        <div class="text-5xl mb-2">💎</div>
+                        <p class="font-semibold">Deformación</p>
+                    </div>
+                    <div class="text-4xl text-yellow-500">→</div>
+                    <div class="text-center">
+                        <div class="text-5xl mb-2">🔋</div>
+                        <p class="font-semibold">Almacenaje</p>
+                    </div>
+                    <div class="text-4xl text-yellow-500">→</div>
+                    <div class="text-center">
+                        <div class="text-5xl mb-2">💡</div>
+                        <p class="font-semibold">Uso</p>
+                    </div>
+                </div>
+                <p class="mt-6 text-center max-w-3xl mx-auto text-sm md:text-base">
+                    Cada pisada activa cristales piezoeléctricos que, al deformarse, producen una corriente eléctrica.
+                    Esta energía se almacena y utiliza para diversos fines.
+                </p>
+            </div>
+        </section>
+
+        <!-- Sección de Impacto -->
+        <section class="my-12">
+            <div class="bg-white rounded-2xl p-8 shadow-xl">
+                <h3 class="text-3xl font-bold mb-4 text-center text-teal-600">Impacto</h3>
+                <p class="text-lg mb-6 text-center">Beneficios Tangibles para la Ciudad y sus Habitantes</p>
+                <div class="grid md:grid-cols-3 gap-8 text-center">
+                    <div class="flex flex-col items-center">
+                        <div class="mb-4 text-4xl">🤝</div>
+                        <h4 class="font-semibold text-lg">Inclusión Social</h4>
+                        <p class="mt-2 text-sm">Espacios públicos más seguros y accesibles para todos.</p>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <div class="mb-4 text-4xl">🌱</div>
+                        <h4 class="font-semibold text-lg">Tecnología Sostenible</h4>
+                        <p class="mt-2 text-sm">Reducción de la huella de carbono y fomento de un modelo energético más limpio.</p>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <div class="mb-4 text-4xl">💰</div>
+                        <h4 class="font-semibold text-lg">Ingresos Sostenibles</h4>
+                        <p class="mt-2 text-sm">Modelo de negocio que incluye ingresos por mantenimiento y patrocinios.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de Llamado a la Acción -->
+        <section class="my-12">
+            <div class="bg-custom-dark text-custom-light rounded-2xl p-8 shadow-xl text-center">
+                <h3 class="text-3xl font-bold mb-4 text-yellow-400">Únete a la Revolución de la Energía Peatonal</h3>
+                <p class="text-lg mb-6 opacity-80">
+                    Invitamos a autoridades, inversores y gestores a colaborar en la implementación de EnerPaso.
+                </p>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="p-4 bg-gray-700 rounded-lg shadow-inner">
+                        <span class="text-4xl font-extrabold text-yellow-400">1</span>
+                        <h5 class="font-semibold mt-2">Planificación Colaborativa</h5>
+                        <p class="text-sm opacity-70">Diseñemos una estrategia de implementación personalizada para tu ciudad.</p>
+                    </div>
+                    <div class="p-4 bg-gray-700 rounded-lg shadow-inner">
+                        <span class="text-4xl font-extrabold text-yellow-400">2</span>
+                        <h5 class="font-semibold mt-2">Estudio de Viabilidad</h5>
+                        <p class="text-sm opacity-70">Analicemos el potencial de generación de energía y el retorno de inversión.</p>
+                    </div>
+                    <div class="p-4 bg-gray-700 rounded-lg shadow-inner">
+                        <span class="text-4xl font-extrabold text-yellow-400">3</span>
+                        <h5 class="font-semibold mt-2">Financiación y Alianzas</h5>
+                        <p class="text-sm opacity-70">Exploremos opciones de inversión y modelos de asociación.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-custom-dark text-custom-light py-8 px-6 lg:px-16 text-center">
+        <h4 class="text-xl font-bold mb-2">GRACIAS</h4>
+        <p class="text-sm opacity-80">Cada Paso Cuenta: El Futuro Energético está en Nuestras Manos</p>
+        <div class="mt-4 text-sm opacity-70">
+            <p>Para más información o para agendar una reunión, contáctanos:</p>
+            <p><strong>EnerPaso:</strong> Energía Sostenible</p>
+            <p><strong>Email:</strong> info@enerpaso.es</p>
+            <p><strong>Teléfono:</strong> +34 912 345 678</p>
+            <p><strong>Web:</strong> www.enerpaso.es</p>
+        </div>
+        <p class="mt-8 text-xs opacity-50">&copy; 2024 EnerPaso. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
